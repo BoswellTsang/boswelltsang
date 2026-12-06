@@ -16,4 +16,5 @@ Here are some ideas to get you started:
 -->
 
 **Electrical Engineering @ ubc**
-[Website](boswelltsang.dev)•[LinkedIn](www.linkedin.com/in/boswell-tsang)
+
+[Website](boswelltsang.dev) • [LinkedIn](www.linkedin.com/in/boswell-tsang)
