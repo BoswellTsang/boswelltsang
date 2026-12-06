@@ -23,4 +23,6 @@ Here are some ideas to get you started:
 
 [Smart Dashboard](https://github.com/BoswellTsang/Dashboard/tree/main): Battery powered e-ink smart dashboard
 
-[Website](boswelltsang.dev) • [LinkedIn](www.linkedin.com/in/boswell-tsang)
+📫**Contact me!**
+
+[Website](boswelltsang.dev) • [LinkedIn](www.linkedin.com/in/boswell-tsang) • boswelltsang68@gmail.com
