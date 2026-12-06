@@ -15,6 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-**Electrical Engineering @ ubc**
+**Electrical Engineering @ ubc** 
+
+🚀**Projects**
+
+[Smartwatch](https://github.com/BoswellTsang/Smartwatch) **(Ongoing)**: Custom PCB's with bluetooth, motion sensing, ambient light, and heart-rate sensing
+
+[Smart Dashboard](https://github.com/BoswellTsang/Dashboard/tree/main): Battery powered e-ink smart dashboard
 
 [Website](boswelltsang.dev) • [LinkedIn](www.linkedin.com/in/boswell-tsang)
