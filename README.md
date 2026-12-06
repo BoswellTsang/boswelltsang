@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello! I'm Boswell 😄
 
 <!--
 **BoswellTsang/boswelltsang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+**Electrical Engineering @ ubc**
+[Website](boswelltsang.dev)•[LinkedIn](www.linkedin.com/in/boswell-tsang)
